@@ -1,0 +1,5 @@
+{
+  "name": "TacticalMind AI",
+  "description": "High-fidelity football tactical analysis tool using Gemini 2.5 Flash with Google Search Grounding for real-time match insights and cinematic visualization.",
+  "requestFramePermissions": []
+}
